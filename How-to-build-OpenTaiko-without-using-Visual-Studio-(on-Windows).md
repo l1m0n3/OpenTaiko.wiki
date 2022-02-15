@@ -14,7 +14,7 @@ You can download git installer from [here](https://git-scm.com/download/win). Fo
 **(Note: Do NOT select** `Use Git from Git Bash only` **option in the setup.)**
 
 After git is installed, open up command prompt and run following commands.  
-(Replace `{Path}` with the path of the destination folder you want to download.)
+(Replace `{Path}` with the path of the destination folder where you want to download.)
 
 ```Shell
 cd "{Path}" && git clone https://github.com/0auBSQ/OpenTaiko.git
