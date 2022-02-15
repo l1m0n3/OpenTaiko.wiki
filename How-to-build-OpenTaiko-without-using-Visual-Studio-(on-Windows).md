@@ -10,16 +10,18 @@ After the installation of the buildtools is completed, you need to get the **sou
 You can get the source code from main page of the repository on GitHub (Click "Code" -> "Download ZIP"),  
 **But it is highly recommended to install git and use `clone` command to download as it makes it easier to update to the latest commit.**
 
-You can download git installer from [here](https://git-scm.com/download/win). Follow the instructions to install. In the setup, **Do NOT select** `Use Git from Git Bash only` **option.**
+You can download git installer from [here](https://git-scm.com/download/win). Follow the instructions to install.  
+**(Note: Do NOT select** `Use Git from Git Bash only` **option in the setup.)**
 
-After git is installed, open up command prompt and run these commands. (Replace `{Path}` with the path of the destination folder you want to download.)
+After git is installed, open up command prompt and run following commands.  
+(Replace `{Path}` with the path of the destination folder you want to download.)
 
 ```Shell
 cd "{Path}" && git clone https://github.com/0auBSQ/OpenTaiko.git
 ```
 
 Now you can finally build OpenTaiko!  
-Open up `Developer Command Prompt for VS 2022` and run these commands.
+Open up `Developer Command Prompt for VS 2022` and run following command.
 ```Shell
 msbuild "{Path of TJAPlayer3.sln in the source code folder}" /t:build -restore /p:Configuration=Release;Platform="x86"
 ```
