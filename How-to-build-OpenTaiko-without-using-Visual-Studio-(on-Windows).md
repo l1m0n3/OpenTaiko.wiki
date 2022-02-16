@@ -21,9 +21,6 @@ cd "{Path}" && git clone https://github.com/0auBSQ/OpenTaiko.git
 ```
 
 Now you can finally build OpenTaiko!  
-Open up `Developer Command Prompt for VS 2022` and run following command.
-```Shell
-msbuild "{Path of TJAPlayer3.sln in the source code folder}" /t:build -restore /p:Configuration=Release;Platform="x86"
-```
+All you need to do is just run `build.bat`. And you can play OpenTaiko immediately by executing `OpenTaiko.exe` in `Test` folder!
 
 That's all :D
